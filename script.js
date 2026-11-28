@@ -1288,7 +1288,7 @@ if (isSectionHeader(level)) {
         // Урок с генератором заданий: вместо номера — иконка мозга (иконки лежат в icons.js).
         // isGenerator — старый режим с формулами, hasGenerator — обычный урок с "generator" в tasks (ОГЭ).
         if (typeof iconSvg === 'function') {
-            numberSpan.innerHTML = iconSvg('brain', { size: 40, stroke: 2.4 });
+            numberSpan.innerHTML = iconSvg('brain', { size: 53, stroke: 2 });
             numberSpan.style.lineHeight = '0';
             if (numberSpan.firstChild) numberSpan.firstChild.style.display = 'block';
         } else {
