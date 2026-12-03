@@ -4201,11 +4201,11 @@ function createGraphBox(graphCommands) {
     return graphWrapper;
                                                             }
 
-/* ===== Листание заданий (только тема из 1-5-sheets.json) ===== */
+/* ===== Листание заданий (тема 1-5-zadania.json и её подтемы: sheets, plans) ===== */
 const lessonNav = { states: {}, max: 0 };
 
 function lessonNavEnabled() {
-    return !!(currentLesson && currentTopic && /1-5-sheets/.test(currentTopic.sourceUrl || ''));
+    return !!(currentLesson && currentTopic && /1-5-(zadania|sheets|plans)/.test(currentTopic.sourceUrl || ''));
 }
 
 function lessonNavSave(idx) {
